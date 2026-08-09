@@ -1562,6 +1562,7 @@ Integrations and tools designed to simplify data exploration, analysis and enhan
 - [subelsky/bundler_mcp](https://github.com/subelsky/bundler_mcp) 💎 🏠 - Enables agents to query local information about dependencies in a Ruby project's `Gemfile`.
 - [zcaceres/markdownify-mcp](https://github.com/zcaceres/markdownify-mcp) 📇 🏠 - An MCP server to convert almost any file or web content into Markdown
 - [laszlopere/mcp-gnu-units](https://github.com/laszlopere/mcp-gnu-units) [![laszlopere/mcp-gnu-units MCP server](https://glama.ai/mcp/servers/laszlopere/mcp-gnu-units/badges/score.svg)](https://glama.ai/mcp/servers/laszlopere/mcp-gnu-units) 🐍 🏠 🐧 - Unit conversion and dimensional analysis backed by the bundled GNU units database (3000+ units, compound expressions, reduction to SI base units). Offline and deterministic. `uvx mcp-gnu-units`.
+- [akashagg30/relay](https://github.com/akashagg30/relay) 📇 🏠 🐧 - Let AI agents explore, interact with, and test Android apps using natural language. 14 MCP tools for QA workflows, regression testing, and accessibility validation. Runs on-device via HTTP. Apache 2.0.
 
 ### 📊 <a name="data-visualization"></a>Data Visualization
 
